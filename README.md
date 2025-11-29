@@ -39,8 +39,8 @@ pip install -r requirements.txt
 cat > .env << 'EOF'
 # LiteLLM Configuration
 LITELLM_API_KEY=your_litellm_api_key_here
-LITELLM_BASE_URL=https://litellm-dev.sangria.tech/
-LITELLM_MODEL=sangria_reasoning_claude
+LITELLM_BASE_URL=https://litellm/
+LITELLM_MODEL=model_name
 
 # Teams Webhook Configuration
 TEAMS_WEBHOOK_URL=your_teams_webhook_url_here
@@ -60,8 +60,8 @@ EOF
 ```env
 # LiteLLM Configuration
 LITELLM_API_KEY=your_litellm_api_key_here
-LITELLM_BASE_URL=https://litellm-dev.sangria.tech/
-LITELLM_MODEL=sangria_reasoning_claude
+LITELLM_BASE_URL=https://litellm/
+LITELLM_MODEL=model_name
 
 # Teams Webhook Configuration
 TEAMS_WEBHOOK_URL=your_teams_webhook_url_here
@@ -129,8 +129,8 @@ All configuration is managed through environment variables in the `.env` file:
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `LITELLM_API_KEY` | Your LiteLLM API key | Required |
-| `LITELLM_BASE_URL` | LiteLLM base URL | `https://litellm-dev.sangria.tech/` |
-| `LITELLM_MODEL` | Model name to use | `sangria_reasoning_claude` |
+| `LITELLM_BASE_URL` | LiteLLM base URL | `https://litellm/` |
+| `LITELLM_MODEL` | Model name to use | `model_name` |
 | `TEAMS_WEBHOOK_URL` | Microsoft Teams webhook URL for alerts | Required |
 | `HALLUCINATION_THRESHOLD` | Confidence score threshold (0-1) | `0.7` |
 | `MAX_REQUESTS_PER_WINDOW` | Maximum requests per time window | `2` |

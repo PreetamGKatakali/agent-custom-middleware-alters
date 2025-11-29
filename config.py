@@ -15,8 +15,8 @@ class Config:
     
     # LiteLLM Configuration
     LITELLM_API_KEY: str = os.getenv("LITELLM_API_KEY", "")
-    LITELLM_BASE_URL: str = os.getenv("LITELLM_BASE_URL", "https://litellm-dev.sangria.tech/")
-    LITELLM_MODEL: str = os.getenv("LITELLM_MODEL", "sangria_reasoning_claude")
+    LITELLM_BASE_URL: str = os.getenv("LITELLM_BASE_URL", "https://litellm/")
+    LITELLM_MODEL: str = os.getenv("LITELLM_MODEL", "model_name")
     
     # Teams Webhook Configuration
     TEAMS_WEBHOOK_URL: str = os.getenv("TEAMS_WEBHOOK_URL", "")
